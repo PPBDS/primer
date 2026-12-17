@@ -1,6 +1,6 @@
 # Primer authoring guide — Authoring tutorials (§3, §5–§7, §9, §15)
 
-> **Primer tutorials follow the base tutorial guide ([`tutorials/CLAUDE.md` in PPBDS/ai-rules](https://github.com/PPBDS/ai-rules/blob/main/claude-md/tutorials/CLAUDE.md)) by default; this file only adds Primer specifics or records explicit overrides.**
+> **Primer tutorials follow the base tutorial guide (in the [learnr2-tutorials/making-tutorials](https://github.com/learnr2-tutorials/making-tutorials) repo) by default; this file only adds Primer specifics or records explicit overrides.**
 
 > A part of the Primer authoring guide. Start at the index — [`CLAUDE.md`](../CLAUDE.md) — which maps each `§` to its file. **Section numbers are unchanged**, so every `§N.M` cross-reference in the guide still resolves via that map.
 

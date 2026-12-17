@@ -2,7 +2,7 @@
 
 > A part of the Primer authoring guide. Start at the index — [`CLAUDE.md`](../CLAUDE.md) — which maps each `§` to its file. **Section numbers are unchanged**, so every `§N.M` cross-reference in the guide still resolves via that map.
 >
-> **These exercises sit on top of the base tutorial guide ([`tutorials/CLAUDE.md` in PPBDS/ai-rules](https://github.com/PPBDS/ai-rules/blob/main/claude-md/tutorials/CLAUDE.md))** — its canonical question shape, `echo = TRUE` answers, knowledge-drop rules, and evidence conventions apply throughout unless a Primer override says otherwise.
+> **These exercises sit on top of the base tutorial guide (in the [learnr2-tutorials/making-tutorials](https://github.com/learnr2-tutorials/making-tutorials) repo)** — its canonical question shape, `echo = TRUE` answers, knowledge-drop rules, and evidence conventions apply throughout unless a Primer override says otherwise.
 
 ---
 

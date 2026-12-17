@@ -1,6 +1,6 @@
 # CLAUDE.md — Preceptor's Primer authoring guide (index)
 
-> **Primer tutorials follow the base tutorial guide — [`tutorials/CLAUDE.md` in PPBDS/ai-rules](https://github.com/PPBDS/ai-rules/blob/main/claude-md/tutorials/CLAUDE.md) — by default.** They are "normal" tutorials; that guide is the default contract and the source of truth for everything common to all tutorials. **Read it first.** This Primer guide adds only what is *specific* to the Primer, or records an **explicit override** (never a silent one). (Book chapters are a different artifact — the base guide is tutorial-only; see [`guide/chapters.md`](guide/chapters.md).)
+> **Primer tutorials follow the base tutorial guide — in the [learnr2-tutorials/making-tutorials](https://github.com/learnr2-tutorials/making-tutorials) repo — by default.** They are "normal" tutorials; that guide is the default contract and the source of truth for everything common to all tutorials. **Read it first.** This Primer guide adds only what is *specific* to the Primer, or records an **explicit override** (never a silent one). (Book chapters are a different artifact — the base guide is tutorial-only; see [`guide/chapters.md`](guide/chapters.md).)
 
 This file is the working reference for creating data science education artifacts. The first artifact is a chapter in the textbook *Preceptor's Primer for Bayesian Data Science: Using the Cardinal Virtues for Inference*. The second is a matching learnr tutorial. Every chapter has an associated tutorial and vice versa. The third is a class exercise covering similar material. The file is addressed to Claude. David Kane is the author; Claude is the co-author he collaborates with to produce new material.
 
@@ -18,7 +18,7 @@ This index (auto-loaded everywhere in the repo) carries the base-guide relations
 
 ## Base tutorial guide (read this first)
 
-Primer tutorials are "normal" tutorials, so they inherit the **base tutorial guide** — the default contract for authoring any data science tutorial in this ecosystem, [`claude-md/tutorials/CLAUDE.md` in the PPBDS/ai-rules repo](https://github.com/PPBDS/ai-rules/blob/main/claude-md/tutorials/CLAUDE.md). **Before writing any Primer tutorial, read in and accept that guide.** It is the default; this guide does not repeat it.
+Primer tutorials are "normal" tutorials, so they inherit the **base tutorial guide** — the default contract for authoring any data science tutorial in this ecosystem, in the [learnr2-tutorials/making-tutorials](https://github.com/learnr2-tutorials/making-tutorials) repo. **Before writing any Primer tutorial, read in and accept that guide.** It is the default; this guide does not repeat it.
 
 The base guide is the source of truth for everything common to all such tutorials:
 
